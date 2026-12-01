@@ -763,7 +763,7 @@
 
     current = id;
     const el = document.createElement('div');
-    el.className = `screen ${id}`;
+    el.className = `screen screen-${id}`; // prefixed, so a step name never matches another style
     if (changed && before !== -1) {
       el.classList.add('enter');
       if (ORDER.indexOf(id) < before) el.classList.add('back');

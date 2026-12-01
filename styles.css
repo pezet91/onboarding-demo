@@ -86,16 +86,16 @@ h1 { font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 7
 .brand span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: var(--ink); }
 
 /* Start screen: full-width key visual with a white panel below */
-.phone:has(.welcome) { background: var(--accent); }
-.welcome { background: var(--accent); }
+.phone:has(.screen-welcome) { background: var(--accent); }
+.screen-welcome { background: var(--accent); }
 .hero { flex: 1 1 0; min-height: 140px; margin-bottom: -28px; overflow: hidden; }
 .hero > svg { display: block; width: 100%; height: 100%; overflow: visible; stroke: none; }
-.welcome .content {
+.screen-welcome .content {
   position: relative; flex: 0 1 auto; padding: 28px 20px 4px;
   border-radius: 28px 28px 0 0; background: var(--paper);
 }
 /* The 1px overlap hides a hairline gap between the two white areas. */
-.welcome .actions { position: relative; margin-top: -1px; padding-top: 13px; background: var(--paper); }
+.screen-welcome .actions { position: relative; margin-top: -1px; padding-top: 13px; background: var(--paper); }
 .hero .sun { fill: #ffd771; }
 .hero text { font-weight: 800; text-anchor: middle; fill: var(--ink); }
 .hero .cloud { fill: #fff; opacity: 0.75; }
@@ -150,7 +150,7 @@ h1 { font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 7
 }
 @keyframes float { from { transform: translateY(4px); } to { transform: translateY(-5px); } }
 @keyframes pop-in { from { opacity: 0; transform: scale(0.9); } }
-.welcome h1 { font-size: 40px; }
+.screen-welcome h1 { font-size: 40px; }
 .badge { display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 24px; border-radius: 18px; background: var(--ink); }
 .badge svg { width: 32px; height: 32px; stroke-width: 2; }
 .badge.pop { animation: pop-in 260ms var(--ease-out) 120ms both; }
@@ -365,7 +365,7 @@ h1 { font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 7
   .notes-head { gap: 10px; }
   .jump span { display: none; }
   .cells { gap: 5px; }
-  .welcome h1 { font-size: 34px; }
+  .screen-welcome h1 { font-size: 34px; }
 }
 @media (min-width: 900px) and (max-width: 1000px) { .stage { gap: 28px; } }
 

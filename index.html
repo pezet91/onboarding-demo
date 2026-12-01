@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A clickable sign-up demo with notes on each step.">
+  <title>Sign-up demo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2315202b'/%3E%3Cpath d='M6 12l5 10 5-8 5 8 4-7' fill='none' stroke='%23ffc533' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25.500' cy='9' r='2.500' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+  <main class="stage">
+    <section class="phone" aria-label="Sign-up demo">
+      <div class="statusbar" aria-hidden="true"><span>9:41</span><span class="battery"></span></div>
+      <div class="app" id="app"></div>
+      <div class="sheets" id="sheets"></div>
+    </section>
+
+    <button class="notes-toggle" id="notes-toggle" type="button" aria-expanded="false" aria-controls="notes">
+      <span>What changed here</span><span class="notes-step" id="notes-step"></span>
+    </button>
+    <div class="notes-scrim" id="notes-scrim"></div>
+
+    <aside class="notes" id="notes" aria-label="Notes on this step">
+      <div class="notes-head">
+        <label class="jump">
+          <span>Step</span>
+          <select id="jump"></select>
+        </label>
+        <button class="text-btn" id="restart" type="button">Restart</button>
+        <button class="icon-btn notes-close" id="notes-close" type="button" aria-label="Close notes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="notes-body" id="notes-body" tabindex="0" role="region" aria-label="Notes"></div>
+    </aside>
+  </main>
+  <noscript>This demo needs JavaScript.</noscript>
+
+  <script src="vendor/libphonenumber-max.js"></script>
+  <script src="logic.js?v=2"></script>
+  <script src="content.js?v=4"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>

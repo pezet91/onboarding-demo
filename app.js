@@ -810,7 +810,9 @@
       ${part('now', 'Current flow', n.now)}
       ${part('changed', n.changedTitle || 'What changed', n.changed)}
       ${part('look', n.lookTitle || 'Try this and notice', n.look)}
-      ${n.check ? `<section><h3>Idea to test</h3><p>${esc(n.check)}</p></section>` : ''}`;
+      ${n.check ? `<section><h3>Idea to test</h3><p>${esc(n.check)}</p></section>` : ''}
+      ${n.review ? `<section class="review-cta"><h3>${esc(n.review)}</h3>
+        <a class="btn primary" href="review.html">See my notes on the first transfer and ID check</a></section>` : ''}`;
     $('#notes-body').scrollTop = 0;
     $('#jump').value = current;
     $('#notes-step').textContent = `${ORDER.indexOf(current) + 1} of ${ORDER.length}`;

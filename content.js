@@ -46,6 +46,7 @@ window.Content = {
         'I only walked through it once, and I have no access to your data. Each idea comes with something to check.',
       ],
       lookTitle: 'Before you start',
+      review: 'Also: your live app after sign-up',
     },
     dob: {
       name: 'Date of birth',
@@ -178,6 +179,7 @@ window.Content = {
       ],
       look: ['Go back and answer yes to the political exposure question. The account then goes to extra review and isn’t shown as ready.'],
       check: 'More customers finish verification, with fewer “what’s happening?” contacts. I’d compare returns to verification and support contacts about status.',
+      review: 'Next: what happened after sign-up in your live app',
     },
   },
 };

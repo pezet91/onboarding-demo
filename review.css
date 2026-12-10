@@ -81,6 +81,7 @@ h1:focus, main:focus { outline: none; }
 }
 .shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 300ms var(--ease-out); }
 .shots.two .shot { height: calc(var(--shot-h) * 0.94); }
+.shots.light .shot { border-color: var(--paper); box-shadow: 0 0 0 1px var(--line); }
 
 .text { max-width: 520px; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 12px; }
@@ -101,7 +102,7 @@ h1 { font-size: clamp(26px, 2.6vw, 34px); line-height: 1.15; letter-spacing: -0.
 .intro .btn { margin-top: 28px; width: auto; }
 
 /* Intro: every step at a glance */
-.map { display: grid; grid-template-columns: repeat(7, minmax(0, 96px)); gap: 18px 14px; }
+.map { display: grid; grid-template-columns: repeat(8, minmax(0, 84px)); gap: 18px 12px; }
 .map button {
   display: grid; gap: 6px; padding: 0; text-align: left;
   transition: transform 200ms var(--ease-out);

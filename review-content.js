@@ -171,6 +171,24 @@ window.Review = {
         'Review the email templates in every language, not only Polish. If the Polish one was translated like this, other languages may be too.',
       ],
       shots: ['3525'],
+      frame: 'light', // the email has its own dark side bands, so a dark frame looks doubled
+    },
+    {
+      id: 'more-info',
+      kicker: 'Two days later',
+      tag: 'improve',
+      title: 'An email asks for more information, the app doesn’t let me give it',
+      saw: [
+        'Two days after the transfer I got an email: “Zweryfikuj płatność: Wymagane jest podjęcie działania” (“Verify payment: action required”). It asked for my occupation and my full name, including a patronymic or middle name, within 5 working days.',
+        'My name is already on the ID document I sent, with every name and special character, so this question surprised me.',
+        'In the app I don’t see any of this. Only in the transfer details: “W toku” (“In progress”), we need more information, check the chat. Tapping that section does nothing. I can’t give the missing information in the app, and the app doesn’t say what is missing.',
+        'I could reply to the email, but it came from hello@transfergo.com. I doubt a reply to an automatic message reaches anyone.',
+      ],
+      suggest: [
+        'Show in the app what is missing, with a short, simple form to fill it in.',
+        'Emails can still go out, but the main channel should be push notifications that open the right step in the app.',
+      ],
+      shots: ['mail', 'pending'],
     },
     {
       id: 'summary',
@@ -182,6 +200,7 @@ window.Review = {
         ['improve', 'Let the customer choose an accepted document type before the photo.'],
         ['improve', 'Change the transfer status together with the KYC result.'],
         ['improve', 'A chat that knows the customer’s status and can open ID verification or a document upload.'],
+        ['improve', 'When more information is needed, show it in the app with a short form, and send a push notification that opens it.'],
         ['works', 'Keep: address search, the clear exit from verification, and a result in seconds.'],
       ],
     },

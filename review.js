@@ -27,7 +27,7 @@
 
   function shots(step) {
     const list = step.shots || [];
-    return `<div class="shots${list.length > 1 ? ' two' : ''}">${list.map((id, n) => `
+    return `<div class="shots${list.length > 1 ? ' two' : ''}${step.frame === 'light' ? ' light' : ''}">${list.map((id, n) => `
       <button class="shot" type="button" data-zoom="${id}"
         aria-label="Enlarge screenshot${list.length > 1 ? ` ${n + 1} of ${list.length}` : ''}">
         <img src="${src(id)}" alt="App screenshot${list.length > 1 ? ` ${n + 1} of ${list.length}` : ''}: ${esc(step.title)}"
